@@ -21,17 +21,19 @@ Halo! Saya **Jeri Ekopurnomo** (*Jerry Digital Application*), pengembang aplikas
 
 ### 🚀 Proyek yang Sudah Dibuat
 
-1. **SADAR_LAH** — Sistem Aplikasi Data Rekap Laporan Harian *(Satpol PP)*
-2. **Siprawan** — Sistem Peta Daerah Rawan Gangguan Trantibum *(Satpol PP)*
-3. **Spion** — Sistem Piket Online *(Satpol PP)*
-4. **Si Dino** — Sistem Digital Nomor Surat *(Satpol PP)*
-5. **Kopi Arang** — Kontrol Permintaan Barang *(Satpol PP)*
-6. **Arek Dinasti** — Aplikasi Rekap Dinas dan Cuti *(Satpol PP)*
-7. **Papeda** — Pantau Pelanggar Perda *(Satpol PP)*
-8. **Siredap** — Sistem Rekap Pengawalan *(Satpol PP)*
-9. **Sibatra** — Sistem Informasi Basis Data dan Tracking Atlet *(Dispopar)*
-10. **Kopkar-KNE** — Aplikasi Koperasi KNE *(KNE)*
-11. **Si imo** - Sistem Invoice Modern *(KNE)*
+| # | Nama Aplikasi | Kategori / Instansi | Deskripsi Sistem | Platform / Status |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | **SADAR_LAH** | 🏛️ Satpol PP | Sistem Aplikasi Data Rekap Laporan Harian | `Web` `Firebase` |
+| 2 | **Siprawan** | 🏛️ Satpol PP | Sistem Peta Daerah Rawan Gangguan Trantibum | `Web` `Map View` |
+| 3 | **Spion** | 🏛️ Satpol PP | Sistem Piket Online | `Web App` |
+| 4 | **Si Dino** | 🏛️ Satpol PP | Sistem Digital Nomor Surat | `Web` `Database` |
+| 5 | **Kopi Arang** | 🏛️ Satpol PP | Kontrol Permintaan Barang | `Internal App` |
+| 6 | **Arek Dinasti** | 🏛️ Satpol PP | Aplikasi Rekap Dinas dan Cuti | `Web System` |
+| 7 | **Papeda** | 🏛️ Satpol PP | Pantau Pelanggar Perda | `Web & Mobile` |
+| 8 | **Siredap** | 🏛️ Satpol PP | Sistem Rekap Pengawalan | `Report System` |
+| 9 | **Sibatra** | 🏅 Dispopar | Sistem Informasi Basis Data dan Tracking Atlet | `Web` `Tracking` |
+| 10 | **Kopkar-KNE** | 💼 KNE | Aplikasi Koperasi KNE | `Finance App` |
+| 11 | **Si imo** | 💼 KNE | Sistem Invoice Modern | `Billing System` |
 ---
 
 ### 🛠️ Teknologi & Tools
